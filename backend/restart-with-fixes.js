@@ -10,7 +10,7 @@ console.log('=== APPLYING ALL DATABASE FIXES AND RESTARTING SERVER ===');
 // Connect to MongoDB with hardcoded URI
 const connectDB = async () => {
   try {
-    const conn = await mongoose.connect('mongodb+srv://Sakshi:Homease@cluster0.jum4d.mongodb.net/Homease');
+    const conn = await mongoose.connect('mongodb://localhost:27017/your_database_name');
     console.log(`MongoDB Connected: ${conn.connection.host}`);
     return conn;
   } catch (error) {
